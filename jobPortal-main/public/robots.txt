@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin
+Disallow: /candidate/
+Disallow: /company/
+Disallow: /trainer/
+Disallow: /settings
+Disallow: /notifications
+Disallow: /onboarding
+Disallow: /reset-password
+Allow: /
