@@ -24,3 +24,8 @@ dist-ssr
 
 .env.*
 !.env.example
+
+/jobPortal-main/
+.env
+.env.*
+!.env.example
